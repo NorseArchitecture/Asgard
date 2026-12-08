@@ -46,7 +46,7 @@ Declared law — `Norse.Abstractions`: contracts and the rules every realm must 
 - `dotnet build Asgard.slnx` — warnings are errors; a single warning fails.
 - `dotnet test Asgard.slnx` — xUnit v3 + Shouldly on Microsoft.Testing.Platform. **VSTest `--filter` does NOT work** — use `dotnet test tests/Abstractions.Contracts.Tests -- --filter-class "*.OutcomeTests"`.
 - **NEVER `dotnet test` a test project containing zero tests** — xUnit v3 fails the run (every current test project has tests; keep it that way when adding projects).
-- SDK pinned by `global.json`: `11.0.100-` prerelease, rollForward latestFeature.
+- SDK pinned by `global.json`: `11.0.100`, rollForward latestFeature.
 
 ## Architecture Facts (decided — do not re-litigate)
 

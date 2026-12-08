@@ -5,8 +5,8 @@
 	</PropertyGroup>
 	<ItemGroup>
 		<PackageReference Include="FluentValidation" Version="12.*" />
-		<PackageReference Include="Microsoft.AspNetCore.Authorization" Version="11.*-*" />
-		<PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="11.*-*" />
+		<PackageReference Include="Microsoft.AspNetCore.Authorization" Version="11.*" />
+		<PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="11.*" />
 		<PackageReference Include="Norse.Blazilla" Version="2.*-*" />
 		<ProjectReference Include="../Abstractions.Contracts/Abstractions.Contracts.csproj" />
 		<ProjectReference
